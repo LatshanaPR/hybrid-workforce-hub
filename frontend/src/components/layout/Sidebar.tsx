@@ -35,16 +35,28 @@ const Sidebar: React.FC = () => {
   const isActive = (path: string) => location.pathname === path;
 
   return (
-    <aside className="w-64 bg-sidebar flex flex-col shadow-sidebar">
+    <aside 
+      className="w-64 flex flex-col"
+      style={{
+        background: 'linear-gradient(180deg, hsl(224 76% 18%) 0%, hsl(224 76% 22%) 50%, hsl(224 76% 20%) 100%)',
+        boxShadow: '4px 0 24px -8px hsl(224 76% 15% / 0.4)'
+      }}
+    >
       {/* Logo Section */}
-      <div className="p-5 border-b border-sidebar-border">
+      <div className="p-5 border-b border-sidebar-border/50">
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 bg-sidebar-primary rounded-lg flex items-center justify-center">
-            <Building2 className="w-6 h-6 text-sidebar-primary-foreground" />
+          <div 
+            className="w-10 h-10 rounded-xl flex items-center justify-center"
+            style={{
+              background: 'linear-gradient(135deg, hsl(199 89% 65%) 0%, hsl(217 91% 60%) 100%)',
+              boxShadow: '0 4px 12px -2px hsl(199 89% 50% / 0.4)'
+            }}
+          >
+            <Building2 className="w-6 h-6 text-white" />
           </div>
           <div>
-            <h1 className="text-lg font-bold text-sidebar-foreground">Cube AI</h1>
-            <p className="text-xs text-sidebar-foreground/60">Workforce Manager</p>
+            <h1 className="text-lg font-bold text-sidebar-foreground tracking-tight">Cube AI</h1>
+            <p className="text-xs text-sidebar-foreground/60 font-medium">Workforce Manager</p>
           </div>
         </div>
       </div>
