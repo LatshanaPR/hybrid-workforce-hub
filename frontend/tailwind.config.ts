@@ -80,6 +80,8 @@ export default {
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",
         sm: "calc(var(--radius) - 4px)",
+        xl: "calc(var(--radius) + 4px)",
+        "2xl": "calc(var(--radius) + 8px)",
       },
       keyframes: {
         "accordion-down": {
@@ -102,6 +104,10 @@ export default {
           "0%, 100%": { opacity: "1" },
           "50%": { opacity: "0.7" },
         },
+        "shimmer": {
+          "0%": { backgroundPosition: "-200% 0" },
+          "100%": { backgroundPosition: "200% 0" },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
@@ -109,11 +115,17 @@ export default {
         "fade-in": "fade-in 0.3s ease-out",
         "slide-in-left": "slide-in-left 0.3s ease-out",
         "pulse-soft": "pulse-soft 2s ease-in-out infinite",
+        "shimmer": "shimmer 2s linear infinite",
       },
       boxShadow: {
+        "glass": "0 4px 24px -1px hsl(224 76% 33% / 0.08), 0 2px 8px -2px hsl(224 76% 33% / 0.08), inset 0 1px 0 0 hsl(0 0% 100% / 0.1)",
+        "glass-hover": "0 8px 32px -4px hsl(224 76% 33% / 0.12), 0 4px 16px -4px hsl(224 76% 33% / 0.08), inset 0 1px 0 0 hsl(0 0% 100% / 0.15)",
         "card": "0 1px 3px 0 rgb(0 0 0 / 0.05), 0 1px 2px -1px rgb(0 0 0 / 0.05)",
         "card-hover": "0 4px 6px -1px rgb(0 0 0 / 0.07), 0 2px 4px -2px rgb(0 0 0 / 0.05)",
-        "sidebar": "4px 0 6px -1px rgb(0 0 0 / 0.1)",
+        "sidebar": "4px 0 24px -8px hsl(224 76% 15% / 0.4)",
+      },
+      backdropBlur: {
+        xs: "2px",
       },
     },
   },

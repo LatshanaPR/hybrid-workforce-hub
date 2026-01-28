@@ -3,7 +3,17 @@ import * as React from "react";
 import { cn } from "@/lib/utils";
 
 const Card = React.forwardRef<HTMLDivElement, React.HTMLAttributes<HTMLDivElement>>(({ className, ...props }, ref) => (
-  <div ref={ref} className={cn("rounded-lg border bg-card text-card-foreground shadow-sm", className)} {...props} />
+  <div 
+    ref={ref} 
+    className={cn(
+      "rounded-2xl text-card-foreground transition-all duration-300",
+      "bg-white/70 dark:bg-card/80 backdrop-blur-xl",
+      "border border-white/20 dark:border-border/30",
+      "shadow-[0_4px_24px_-1px_hsl(224_76%_33%_/_0.08),0_2px_8px_-2px_hsl(224_76%_33%_/_0.08),inset_0_1px_0_0_hsl(0_0%_100%_/_0.1)]",
+      className
+    )} 
+    {...props} 
+  />
 ));
 Card.displayName = "Card";
 
